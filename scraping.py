@@ -100,7 +100,7 @@ def build_vector_database():
             for uni in universities
         ]
 
-        db = Chroma.from_documents(documents, embedding_function=embeddings, persist_directory=persist_dir)
+        db = Chroma.from_documents(documents, embedding=embeddings, persist_directory=persist_dir)
         db.persist()
 
     print("✅ Done! Vector DB is ready.")

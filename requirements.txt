@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+openai
+requests
+beautifulsoup4
+selenium
+webdriver-manager
+langchain
+langchain-chroma
+langchain-huggingface
+sentence-transformers
